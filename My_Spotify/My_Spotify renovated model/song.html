@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Songs</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    .album {
+      margin: 20px 0;
+      padding: 10px;
+      background: #1e1e1e;
+      border-radius: 10px;
+    }
+    .album h2 {
+      color: #1db954;
+      margin-bottom: 10px;
+    }
+    .song {
+      padding: 5px 0;
+      cursor: pointer;
+    }
+    .song:hover {
+      color: #1db954;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="songs">
+    <!-- Album: Aashiqui 2 -->
+    <div class="album" data-album="Aashiqui 2">
+      <h2>Aashiqui 2</h2>
+      <div class="song" data-file="songs/Aashiqui2/Bhula Dena Aashiqui 2 128 Kbps.mp3">Bhula Dena</div>
+      <div class="song" data-file="songs/Aashiqui2/Chahun Main Ya Naa Aashiqui 2 128 Kbps.mp3">Chahun Main Ya Naa</div>
+    </div>
+
+    <!-- Album: Main Hoon Na -->
+    <div class="album" data-album="Main Hoon Na">
+      <h2>Main Hoon Na</h2>
+      <div class="song" data-file="songs/Main Hoon Na/Tumhe Jo Maine Dekha Main Hoon Na 128 Kbps.mp3">Tumhe Jo Maine Dekha</div>
+      <div class="song" data-file="songs/Main Hoon Na/Tumse Milke Dil Ka Main Hoon Na 128 Kbps.mp3">Tumse Milke Dil Ka</div>
+    </div>
+
+    <!-- Album: Mohabbatein -->
+    <div class="album" data-album="Mohabbatein">
+      <h2>Mohabbatein</h2>
+      <div class="song" data-file="songs/Mohabbatein/Aankhein Khuli Mohabbatein 128 Kbps.mp3">Aankhein Khuli</div>
+    </div>
+  </div>
+
+  <script>
+    // === Example JS to fetch and play songs dynamically ===
+    const songs = document.querySelectorAll('.song');
+    const audio = new Audio();
+
+    songs.forEach(song => {
+      song.addEventListener('click', () => {
+        const file = song.getAttribute('data-file');
+        audio.src = file;
+        audio.play();
+        console.log('Playing:', file);
+      });
+    });
+  </script>
+
+</body>
+</html>

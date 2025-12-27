@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Your's Spotify - Web Player: Better than your not future & ex partner</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="close">
+                <img class="invert" src="close.svg" alt="">
+            </div>
+            <div class="home rounded m-1 bg-grey p-1">
+                <div class="logo">
+                    <img class="invert" src="logo.svg" alt="">
+                    <span class="logo-text">Spotify</span>
+                </div>
+
+                <ul>
+                    <li>
+                        <img class="invert" src="home.svg" alt="home">
+                        <span>Home</span>
+                    </li>
+                    <li>
+                        <img class="invert" src="search.svg" alt="search">
+                        <span>Search</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="library rounded bg-grey m-1 p-1">
+                <div class="heading">
+                    <img class="invert" src="playlist.svg" alt="">
+                    <h2>Your Library</h2>
+                </div>
+                <div class="songList">
+                    <ul id="songListContainer"></ul>
+                </div>
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/in-en/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/safetyandprivacy/"><span>Safety & Privacy
+                                Center</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span>About Ads</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/accessibility/"><span>Accessibility</span></a></div>
+                    <div><a href="https://www.spotify.com/legal/cookies-policy/" target="_blank"
+                            rel="noopener"><span>Cookies</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right rounded bg-grey ">
+            <div class="header">
+                <div class="nav">
+                    <div class="hamburgerContainer">
+                        <img width="40px" class="invert hamburger" src="hamburger.svg" alt="">
+                        <img class="invert" src="left.svg" alt="">
+                        <img class="invert" src="right.svg" alt="">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="signupbtn">Sign Up</button>
+                    <button class="loginbtn">Login</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+                    <div class="card">
+                        <div class="play">
+                            <div style="                        
+                              display: inline-flex;
+                              align-items: center;
+                              justify-content: center;
+                              width: 40px;
+                              height: 40px;
+                              background-color: #1fdf64;
+                              border-radius: 50%;
+                              position: absolute;
+                              top: 168px;
+                              right: 17px;
+                              opacity: 1;
+                              transition: all 1s ease-out;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e026404721c1943d5069f0805f3" alt="">
+                        <h2>Aashiqui2</h2>
+                        <p>Mithoon, Ankit Tiwari, Jeet GAnnguli</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <div style="                        
+                              display: inline-flex;
+                              align-items: center;
+                              justify-content: center;
+                              width: 40px;
+                              height: 40px;
+                              background-color: #1fdf64;
+                              border-radius: 50%;
+                              position: absolute;
+                              top: 168px;
+                              right: 17px;
+                              opacity: 1;
+                              transition: all 1s ease-out;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e02e7fa423de639247fed12be4a" alt="">
+                        <h2>Main Hoon Na</h2>
+                        <p>2004 .Anu Malik</p>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <div style="                        
+                              display: inline-flex;
+                              align-items: center;
+                              justify-content: center;
+                              width: 40px;
+                              height: 40px;
+                              background-color: #1fdf64;
+                              border-radius: 50%;
+                              position: absolute;
+                              top: 168px;
+                              right: 17px;
+                              opacity: 1;
+                              transition: all 1s ease-out;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <img src="https://i.scdn.co/image/ab67616d00001e0205a0d368c0fbf69c9a76bc81" alt="">
+                        <h2>Mohabbatein-Aankhein Khuli</h2>
+                        <p>2000 .Jatin-Lalit, Lata Mangeshkar</p>
+                    </div>
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle"></div>
+                    </div>
+                    <div class="songinfo"></div>
+                    <div class="songbuttons">
+                        <img width="28px" class="previous" src="previous.svg" alt="">
+                        <img width="28px" class="play" src="play.svg" alt="">
+                        <img width="28px" class="next" src="nextsong.svg" alt="">
+                    </div>
+                    <div class="songtime"></div>
+                    <div class="volume">
+                        <img class="volume-icon invert" src="volume.svg" alt="Volume">
+                        <input type="range" min="0" max="1" step="0.01" value="1" class="volume-slider">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

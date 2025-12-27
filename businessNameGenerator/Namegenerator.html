@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Name Generator</title>
+    <style>
+        h1{
+            text-align: center;
+            font-size: larger;
+            color: black;
+
+        }
+        h2{
+            text-align: center;
+            font-size: medium;
+            color: red;
+        }    
+    </style>
+</head>
+<body>
+    <h1>Fastest way to generate Business Name. </h1>
+    <h2>just leave to random and get your name.</h2>
+
+    <script>
+        rand = Math.random()
+        let first, second, third;
+        if(rand < 0.33){
+            first = "Carzy"
+        }
+        else if(rand < 0.66 && rand >= 0.33){
+            first = "Amazing"
+        }
+        else{
+            first = "Hyper"
+        }
+        rand = Math.random()
+        if(rand < 0.33){
+            second = "Tech"
+        }
+        else if(rand < 0.66 && rand >= 0.33){
+            second = "Soft"
+        }
+        else{
+            second = "Solutions"
+        }
+        rand = Math.random()
+        if(rand < 0.33){
+            third = "India"
+        }
+        else if(rand < 0.66 && rand >= 0.33){
+            third = "Global"
+        }
+        else{
+            third = "World"
+        }
+        console.log(`${first} ${second} ${third}`)
+        alert(`Your Business name is ${first} ${second} ${third}`)
+    </script>
+    
+</body>
+</html>

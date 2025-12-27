@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorial Calculator!</title>
+    <style>
+        h1{
+            text-align: center;
+            background-color: violet;
+        }
+        h2{
+            text-align: center;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>This page calculates Factorrial easily that you say..</h1>
+    <h2>Woooooooooowwoooowowow.......</h2>
+
+    <script>
+        let a = 12;
+        function factorial(number){
+            if(number == 0 || number == 1){
+                return 1;
+            }
+            else{
+                return number * factorial(number - 1);
+            }
+
+            let arr = Array.from(Array(number+1).keys());
+            let c = arr.slice(1,).reduce((a , b)=> a*b);
+            return c;
+
+            let fac =1;
+            for(let i= 1; i<= number; i++){
+                fac = fac * i;
+            }
+            return fac;
+        }
+        console.log(factorial(a));
+        alert(`The factorial of ${a} is ${factorial(a)}`);
+        console.log(factorial(fac));
+        alert(`The factorial of ${fac} is ${factorial(fac)}`);
+    </script>
+    
+</body>
+</html>
